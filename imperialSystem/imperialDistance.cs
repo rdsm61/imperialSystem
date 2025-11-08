@@ -7,7 +7,7 @@ namespace imperialSystem
         public int foot;
         public int inch;
     }
-    class imperialDistance
+    class ImperialDistance
     {
         static void Main(string[] args)
         {
